@@ -1,0 +1,22 @@
+﻿<Window x:Class="ConvertirArchivoAB64.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConvertirArchivoAB64"
+        mc:Ignorable="d"
+        Title="Convertir Archivo en B64" Height="450" Width="800">
+    <Grid>
+        <TextBox Name="txtRutaArchivo" HorizontalAlignment="Left" Margin="10,34,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="651" IsEnabled="False"/>
+        <Button Name="btnBuscarArchivo" Content="Seleccionar Archivo" HorizontalAlignment="Left" Margin="661,34,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.205,-0.181" Height="18" Width="113" Click="btnBuscarArchivo_Click"/>
+        <Button Name="btnConvertirArchivo" Content="Convertir Archivo en B64" HorizontalAlignment="Center" Margin="0,71,0,0" VerticalAlignment="Top" Width="760" Click="btnConvertirArchivo_Click"/>
+        <RichTextBox Name="txtB64" Margin="10,111,12,37" Cursor="Hand" PreviewMouseLeftButtonDown="txtB64_Click" IsReadOnly="True" IsDocumentEnabled="True">
+            <FlowDocument>
+                <Paragraph>
+                    <Run Text=""/>
+                </Paragraph>
+            </FlowDocument>
+        </RichTextBox>
+
+    </Grid>
+</Window>
