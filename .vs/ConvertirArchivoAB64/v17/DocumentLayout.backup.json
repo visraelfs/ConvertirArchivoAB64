@@ -3,12 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ConvertirArchivoAB64||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|c:\\users\\victor flores\\onedrive\\documentos\\repositorios personales\\convertirarchivoab64\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|c:\\users\\victor flores\\onedrive\\documentos\\repositorios personales\\convertirarchivoab64\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DC72DFD-5271-4676-9008-BA83969E1485}|ConvertirArchivoAB64.csproj|c:\\users\\victor flores\\onedrive\\documentos\\repositorios personales\\convertirarchivoab64\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +24,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,19 +44,30 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "ConvertirArchivoAB64",
+              "DocumentMoniker": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\ConvertirArchivoAB64.csproj",
+              "RelativeDocumentMoniker": "ConvertirArchivoAB64.csproj",
+              "ToolTip": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\ConvertirArchivoAB64.csproj*",
+              "RelativeToolTip": "ConvertirArchivoAB64.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-23T17:54:38.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
               "ToolTip": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-22T19:04:25.601Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-22T19:04:25.601Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\VICTOR FLORES\\OneDrive\\Documentos\\Repositorios Personales\\ConvertirArchivoAB64\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
